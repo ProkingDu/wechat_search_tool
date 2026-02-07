@@ -1,0 +1,7 @@
+{
+    "type_interval": 0.1,
+    "search_interval": 4.0,
+    "batch_size": 10,
+    "batch_interval": 10.0,
+    "max_to_process": 520
+}
